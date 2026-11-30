@@ -88,7 +88,7 @@ def calcular_coste_arista(
         else:
             coste += coste * RECARGO_HORA_PUNTA_TRAMO
 
-    if ruta_accesible:
+    if ruta_accesible and es_transbordo:
         if not _tiene_ascensor(info_origen) or not _tiene_ascensor(info_destino):
             coste += PENALIZACION_SIN_ASCENSOR
 
